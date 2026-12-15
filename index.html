@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+<title>Jolo Quickmart | Local Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Jolo Quickmart home">
+    <span class="brand-mark">JQ</span><span><b>JOLO</b><strong>QUICKMART</strong><small>LOCAL STORES. ONE MARKETPLACE.</small></span>
+  </a>
+  <nav><a href="#how">How it works</a><a href="#benefits">For merchants</a><a href="#policy">Our model</a></nav>
+  <div class="nav-actions"><button class="btn btn-outline" id="adminOpen">Admin</button><a class="btn btn-gold" href="#apply">Register your store</a></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">A marketplace rooted in Jolo</span>
+    <h1>Bring your store<br><em>online with Jolo.</em></h1>
+    <p>Connect your local business with customers through one convenient online marketplace built for Jolo, Sulu.</p>
+    <div class="hero-actions"><a class="btn btn-gold btn-large" href="#apply">Become a founding merchant <span>→</span></a><a class="text-link" href="#how">Discover how it works</a></div>
+    <div class="hero-note"><span class="dot"></span> Founding Merchant Program · First 10 establishments</div>
+  </div>
+  <div class="hero-art">
+    <div class="sun"></div><div class="island island-back"></div><div class="island island-front"></div>
+    <div class="boat"><span class="sail sail-one"></span><span class="sail sail-two"></span><span class="hull"></span></div>
+    <div class="woven">✦ ✧ ✦ ✧ ✦</div>
+    <div class="hero-card"><span class="cart-icon">🛒</span><div><b>Your store, online.</b><small>Local shops. Local choice.</small></div></div>
+    <div class="hero-stamp">JOLO<br><small>SULU</small></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><b>10</b><span>Founding merchant slots</span></div>
+  <div><b>FREE</b><span>Initial merchant registration</span></div>
+  <div><b>2%</b><span>Platform fee on eligible completed sales</span></div>
+  <div><b>WEEKLY</b><span>Merchant settlement cycle</span></div>
+</section>
+
+<section class="section" id="how">
+  <div class="section-heading"><span class="eyebrow">Simple onboarding</span><h2>From local store to online storefront.</h2><p>Jolo Quickmart provides the marketplace. You remain in control of your business.</p></div>
+  <div class="steps">
+    <article><span>01</span><div class="step-icon">📝</div><h3>Apply online</h3><p>Submit your store details and the applicable business documents.</p></article>
+    <article><span>02</span><div class="step-icon">🔎</div><h3>Get verified</h3><p>Our admin team reviews your application and follows up if anything is missing.</p></article>
+    <article><span>03</span><div class="step-icon">🏪</div><h3>Set up your store</h3><p>After approval, prepare your storefront, product listings, and prices.</p></article>
+    <article><span>04</span><div class="step-icon">🛵</div><h3>Receive orders</h3><p>Manage orders and arrange delivery through your own delivery team.</p></article>
+  </div>
+</section>
+
+<section class="merchant-band" id="benefits">
+  <div><span class="eyebrow light">For Jolo businesses</span><h2>Your business stays yours.</h2><p>You own your products, set your prices, manage your stock, and handle your sales. Jolo Quickmart gives your store an online channel and order-management tools.</p><a class="btn btn-gold" href="#apply">Apply to join</a></div>
+  <div class="ownership-list"><p><b>✓</b> You control product pricing</p><p><b>✓</b> You manage your own inventory</p><p><b>✓</b> You prepare and deliver orders</p><p><b>✓</b> You remain the seller of your products</p></div>
+</section>
+
+<section class="section policy" id="policy">
+  <div class="section-heading"><span class="eyebrow">Clear from day one</span><h2>Simple, transparent terms.</h2></div>
+  <div class="policy-grid">
+    <article><small>REGISTRATION</small><b>Free</b><p>No registration fee for the initial Founding Merchant Program.</p></article>
+    <article><small>PLATFORM SERVICE FEE</small><b>2%</b><p>Calculated on eligible merchandise value for successfully completed deliveries.</p></article>
+    <article><small>SETTLEMENT</small><b>Weekly</b><p>Weekly reconciliation and settlement according to the agreed payment process.</p></article>
+    <article><small>DELIVERY</small><b>Merchant-managed</b><p>Merchants arrange delivery and disclose delivery charges before order confirmation.</p></article>
+  </div>
+  <p class="fineprint">The 2% fee excludes delivery charges and tips. Refunds, adjustments, taxes, payment charges, and settlement procedures are governed by the signed Merchant Partnership Agreement.</p>
+</section>
+
+<section class="apply-section" id="apply">
+  <div class="apply-intro"><span class="eyebrow light">Founding Merchant Program</span><h2>Put your store on the Jolo map.</h2><p>Apply to become one of the first 10 participating establishments.</p><div class="slot-count"><b id="slotsPublic">10</b><span>founding slots available in this demo</span></div></div>
+  <form id="merchantForm" class="application-form">
+    <h3>Merchant application</h3><p class="form-sub">Complete the form. Fields marked * are required.</p>
+    <div class="form-grid">
+      <label>Business / store name *<input name="store" required maxlength="100" placeholder="e.g. Jolo Family Grocery"></label>
+      <label>Business category *<select name="category" required><option value="">Choose category</option><option>Grocery Store</option><option>Supermarket</option><option>Convenience Store</option><option>Sari-Sari Store</option><option>Food and Beverage</option><option>Other</option></select></label>
+      <label>Owner / representative full name *<input name="owner" required maxlength="100"></label>
+      <label>Mobile number *<input name="phone" required inputmode="tel" placeholder="09XXXXXXXXX"></label>
+      <label>Email address<input name="email" type="email" placeholder="name@example.com"></label>
+      <label>Barangay *<input name="barangay" required></label>
+      <label class="full">Complete business address *<input name="address" required></label>
+      <label>Business operating hours<input name="hours" placeholder="e.g. 8:00 AM – 8:00 PM"></label>
+      <label>Preferred settlement method<select name="settlement"><option>GCash</option><option>Bank transfer</option><option>Other / to be agreed</option></select></label>
+      <label class="full">Short store description<textarea name="description" rows="3" placeholder="Tell customers about your establishment"></textarea></label>
+      <label class="full">Upload applicable business documents <input name="documents" type="file" multiple accept=".pdf,.jpg,.jpeg,.png"></label>
+      <label class="full">Upload store logo or photo <input name="logo" type="file" accept="image/*"></label>
+    </div>
+    <div class="consent"><label><input type="checkbox" name="agree" required> I confirm the information is accurate and agree to the proposed merchant terms, including free initial registration, a 2% platform fee on eligible completed merchandise transactions, weekly settlement, and merchant-managed delivery.</label></div>
+    <button class="btn btn-primary btn-large full" type="submit">Submit merchant application →</button>
+    <p class="fineprint">Prototype notice: this demonstration stores application text only in this browser. Uploaded files are not transmitted or securely stored. Do not submit real IDs or confidential documents here.</p>
+    <div id="formMessage" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">JQ</span><span><b>JOLO</b><strong>QUICKMART</strong><small>LOCAL STORES. ONE MARKETPLACE.</small></span></a><p>Empowering local businesses. Connecting communities.</p><small>© <span id="year"></span> Jolo Quickmart · Jolo, Sulu</small></footer>
+</main>
+
+<div class="modal hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+ <div class="modal-card">
+  <button class="close" id="closeAdmin" aria-label="Close">×</button>
+  <span class="eyebrow">Restricted access</span><h2 id="adminTitle">Admin dashboard</h2>
+  <p>This prototype's admin view is a local demonstration, not a secure production login.</p>
+  <label>Demo access code<input id="adminCode" type="password" placeholder="Enter demo code"></label>
+  <button class="btn btn-primary full" id="enterAdmin">Open demo dashboard</button>
+  <small>Demo code: <b>JOLO-DEMO</b>. Replace with real authentication before deployment.</small>
+ </div>
+</div>
+
+<section class="admin-view hidden" id="adminView">
+ <header class="admin-header"><div><span class="brand-mark">JQ</span><b>JOLO QUICKMART</b><small>ADMINISTRATION</small></div><button class="btn btn-outline" id="exitAdmin">← Back to website</button></header>
+ <div class="admin-wrap">
+  <div class="admin-title"><div><span class="eyebrow">Control center</span><h1>Merchant applications</h1><p>Review applications and manage the founding merchant intake.</p></div><button class="btn btn-gold" id="exportCsv">Export applications ↓</button></div>
+  <div class="admin-metrics"><div><small>TOTAL APPLICATIONS</small><b id="totalApps">0</b></div><div><small>PENDING REVIEW</small><b id="pendingApps">0</b></div><div><small>APPROVED MERCHANTS</small><b id="approvedApps">0</b></div><div><small>FOUNDING SLOTS LEFT</small><b id="slotsLeft">10</b></div></div>
+  <div class="admin-toolbar"><input id="searchApps" placeholder="Search store, owner, barangay…"><select id="statusFilter"><option value="All">All statuses</option><option>Pending</option><option>More information</option><option>Approved</option><option>Rejected</option></select></div>
+  <div id="applicationList" class="application-list"><div class="empty">No applications yet. New submissions will appear here on this browser.</div></div>
+  <p class="admin-warning">Demo only: records are stored in this browser's local storage and are not shared across devices. No secure authentication, backend database, or document storage is connected.</p>
+ </div>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
